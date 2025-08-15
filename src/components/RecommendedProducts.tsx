@@ -44,7 +44,7 @@ export default async function RecommendedProducts({ currentProductId }: { curren
                 {recommendedProducts.map(product => product && (
                     <Link href={`/products/${product.id}`} key={product.id} className="flex items-center space-x-4 group">
                          <div className="relative h-16 w-16 flex-shrink-0 overflow-hidden rounded-md">
-                            <Image src={product.image} alt={product.name} fill className="object-cover" data-ai-hint="digital product" />
+                            <Image src={product.image} alt={product.name} fill className="object-cover" data-ai-hint={`${product.category.toLowerCase()} ${product.name.toLowerCase().split(' ')[0]}`} />
                         </div>
                         <div>
                             <p className="font-medium text-sm group-hover:text-primary transition-colors">{product.name}</p>

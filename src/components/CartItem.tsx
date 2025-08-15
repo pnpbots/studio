@@ -23,7 +23,7 @@ export default function CartItem({ item }: CartItemProps) {
           alt={item.product.name}
           fill
           className="object-cover"
-          data-ai-hint="digital product"
+          data-ai-hint={`${item.product.category.toLowerCase()} ${item.product.name.toLowerCase().split(' ')[0]}`}
         />
       </div>
       <div className="flex-1">

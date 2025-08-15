@@ -35,7 +35,7 @@ export default function ProductCard({ product }: ProductCardProps) {
             width={600}
             height={400}
             className="object-cover w-full h-48"
-            data-ai-hint="digital product"
+            data-ai-hint={`${product.category.toLowerCase()} ${product.name.toLowerCase().split(' ')[0]}`}
           />
         </Link>
       </CardHeader>

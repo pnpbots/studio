@@ -35,7 +35,7 @@ export default function ProductDetailPage({ params }: { params: { id: string } }
               alt={product.name}
               fill
               className="object-cover"
-              data-ai-hint="digital product"
+              data-ai-hint={`${product.category.toLowerCase()} ${product.name.toLowerCase().split(' ')[0]}`}
             />
           </div>
         </div>
