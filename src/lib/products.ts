@@ -107,7 +107,7 @@ export const products: Product[] = [
     longDescription:
       'Jumpstart your predictive analytics projects with our pre-built TensorFlow template. This package includes a well-structured codebase for data preprocessing, model training, and evaluation. Suitable for predicting customer churn, sales forecasting, and more. Full documentation included.',
     price: 129.0,
-    image: 'https://placehold.co/600x400.png',
+    image: 'https://res.cloudinary.com/dt1gjkpyn/image/upload/v1755299846/image_22_ra8m7p.jpg',
     category: 'Tools',
     reviews: [
       { rating: 4, text: 'A great starting point for our project.', author: 'Chris G.' },
