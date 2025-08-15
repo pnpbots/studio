@@ -17,7 +17,7 @@ export default function ShopPage({
   let filteredProducts = [...products];
 
   // Category filtering
-  if (searchParams.category && typeof searchParams.category === 'string') {
+  if (searchParams.category && typeof searchParams.category === 'string' && searchParams.category !== 'all') {
     filteredProducts = filteredProducts.filter(
       p => p.category === searchParams.category
     );
@@ -73,12 +73,12 @@ export default function ShopPage({
         </form>
 
         <form className="flex gap-4">
-          <Select name="category" defaultValue={searchParams.category as string}>
+          <Select name="category" defaultValue={(searchParams.category as string) || 'all'}>
             <SelectTrigger className="w-[180px]">
               <SelectValue placeholder="All Categories" />
             </SelectTrigger>
             <SelectContent>
-              <SelectItem value="">All Categories</SelectItem>
+              <SelectItem value="all">All Categories</SelectItem>
               {categories.map(category => (
                 <SelectItem key={category} value={category}>{category}</SelectItem>
               ))}
