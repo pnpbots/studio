@@ -65,11 +65,7 @@ Product Description: {{{productDescription}}}
 Purchase Amount: {{{purchaseAmount}}}
 User Agreed to Terms: {{{userAgreedToTerms}}}
 
-Return a JSON object with the following format:
-{
-  "isValidTransaction": boolean,
-  "validationReason": string
-}
+Return a JSON object with the format specified in the output schema.
 
 Example 1:
 Input:
@@ -109,19 +105,6 @@ Output:
   "isValidTransaction": true,
   "validationReason": "Transaction is valid as the product is a digital ebook, the user agreed to the terms, and the refund policy states no refunds on digital products."
 }
-
-Output:
-
-```json
-{
-  "isValidTransaction": true,
-  "validationReason": "Reason for validation"
-}
-```
-
-
-
-
 `,
 });
 
