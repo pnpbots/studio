@@ -6,7 +6,7 @@ import Header from '@/components/Header';
 import Footer from '@/components/Footer';
 
 export const metadata: Metadata = {
-  title: 'Amplify Storefront',
+  title: 'Amplify Insights',
   description: 'AI-powered digital products store',
 };
 

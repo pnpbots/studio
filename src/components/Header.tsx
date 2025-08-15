@@ -18,7 +18,7 @@ export default function Header() {
           <Link href="/shop" className="mr-6 flex items-center space-x-2">
             <Bot className="h-6 w-6 text-primary" />
             <span className="font-bold sm:inline-block font-headline">
-              Amplify Storefront
+              Amplify Insights
             </span>
           </Link>
           <nav className="hidden md:flex items-center space-x-6 text-sm font-medium">

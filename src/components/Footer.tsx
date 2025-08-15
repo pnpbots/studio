@@ -9,7 +9,7 @@ export default function Footer() {
           <div className="flex flex-col items-start space-y-4">
             <Link href="/" className="flex items-center space-x-2">
               <Bot className="h-8 w-8 text-primary" />
-              <span className="text-xl font-bold font-headline">Amplify Storefront</span>
+              <span className="text-xl font-bold font-headline">Amplify Insights</span>
             </Link>
             <p className="text-sm text-muted-foreground">
               AI-powered digital products to elevate your business.
@@ -49,7 +49,7 @@ export default function Footer() {
           </div>
         </div>
         <div className="mt-12 pt-8 border-t border-border text-center text-sm text-muted-foreground">
-          <p>&copy; {new Date().getFullYear()} AmplifyInsights LLC. All rights reserved.</p>
+          <p>&copy; {new Date().getFullYear()} Amplify Insights LLC. All rights reserved.</p>
         </div>
       </div>
     </footer>
