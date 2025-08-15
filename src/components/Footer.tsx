@@ -1,5 +1,5 @@
 import Link from 'next/link';
-import { Bot, Linkedin, Twitter } from 'lucide-react';
+import { Bot, Linkedin, Facebook } from 'lucide-react';
 
 export default function Footer() {
   return (
@@ -15,8 +15,8 @@ export default function Footer() {
               AI-powered digital products to elevate your business.
             </p>
             <div className="flex space-x-4 mt-4">
-              <Link href="#" aria-label="Twitter">
-                <Twitter className="h-6 w-6 hover:text-primary transition-colors" />
+              <Link href="#" aria-label="Facebook">
+                <Facebook className="h-6 w-6 hover:text-primary transition-colors" />
               </Link>
               <Link href="#" aria-label="LinkedIn">
                 <Linkedin className="h-6 w-6 hover:text-primary transition-colors" />
@@ -35,7 +35,7 @@ export default function Footer() {
           <div>
             <h3 className="font-semibold tracking-wide uppercase">Support</h3>
             <ul className="mt-4 space-y-2">
-              <li><Link href="#" className="text-sm hover:text-primary transition-colors">Contact Us</Link></li>
+              <li><Link href="/contact" className="text-sm hover:text-primary transition-colors">Contact Us</Link></li>
               <li><Link href="/faq" className="text-sm hover:text-primary transition-colors">FAQ</Link></li>
             </ul>
           </div>
