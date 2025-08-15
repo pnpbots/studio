@@ -4,9 +4,9 @@ export const products: Product[] = [
   {
     id: '1',
     name: 'AI-Powered E-commerce Report Q3 2024',
-    description: 'In-depth analysis of AI trends shaping the future of e-commerce.',
+    description: 'AI powered e-commerce report for small business. Saves money and helps you be more productive.',
     longDescription:
-      'This comprehensive 80-page report provides an in-depth analysis of current and future AI applications in e-commerce, including personalization engines, chatbot effectiveness, and supply chain optimization. Includes exclusive case studies from industry leaders and data-driven forecasts.',
+      'AI powered e-commerce report for small business. Saves money and helps you be more productive.',
     price: 199.99,
     image: 'https://placehold.co/600x400.png',
     category: 'Reports',
