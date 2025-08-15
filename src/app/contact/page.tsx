@@ -27,7 +27,7 @@ export default function ContactPage() {
                     </div>
                     <div className="flex items-center gap-4">
                         <Phone className="h-6 w-6 text-primary" />
-                        <span>57 302 857 3797</span>
+                        <span>+57 302 857 3797</span>
                     </div>
                 </div>
             </div>
