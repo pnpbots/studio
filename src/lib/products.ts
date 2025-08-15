@@ -58,7 +58,7 @@ export const products: Product[] = [
     longDescription:
       'This online course covers the core concepts of generative AI, from foundational models to advanced prompt engineering techniques. Includes 10 hours of video content, hands-on projects, and access to a private community forum. Suitable for beginners and intermediates.',
     price: 249.0,
-    image: 'https://placehold.co/600x400.png',
+    image: 'https://res.cloudinary.com/dt1gjkpyn/image/upload/v1755299848/image_18_n9tulk.jpg',
     category: 'Courses',
     reviews: [
       { rating: 5, text: 'The best course I have taken on this topic. Highly recommended.', author: 'Michael T.' },
