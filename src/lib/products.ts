@@ -132,7 +132,7 @@ export const products: Product[] = [
     longDescription:
       "Take your prompt engineering skills to the next level. This e-book delves into advanced strategies like chain-of-thought, few-shot prompting, and function calling to get the most out of models like Gemini and GPT-4. Includes practical examples and a library of reusable prompts.",
     price: 49.99,
-    image: 'https://placehold.co/600x400.png',
+    image: 'https://res.cloudinary.com/dt1gjkpyn/image/upload/v1755300338/image_30_jw0mja.jpg',
     category: 'Reports',
     reviews: [
       { rating: 5, text: 'This e-book completely changed how I interact with AI.', author: 'Ben K.' },
