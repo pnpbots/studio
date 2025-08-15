@@ -8,7 +8,7 @@ export const products: Product[] = [
     longDescription:
       'This comprehensive report provides a detailed analysis of how artificial intelligence is shaping the e-commerce landscape in the third quarter of 2024. It covers emerging trends, investment opportunities, and case studies of successful AI implementation in online retail. A must-read for business owners, investors, and marketers.',
     price: 199.99,
-    image: 'https://placehold.co/600x400.png',
+    image: 'https://res.cloudinary.com/dt1gjkpyn/image/upload/v1755299856/image_5_pvmkv6.jpg',
     category: 'Reports',
     reviews: [
       { rating: 5, text: 'Incredibly insightful. A must-read for anyone in e-commerce.', author: 'Jane D.' },
