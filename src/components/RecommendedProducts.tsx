@@ -1,0 +1,58 @@
+import { personalizedProductRecommendations } from '@/ai/flows/personalized-product-recommendations';
+import { products } from '@/lib/products';
+import { Card, CardContent, CardHeader, CardTitle } from './ui/card';
+import Image from 'next/image';
+import Link from 'next/link';
+
+export default async function RecommendedProducts({ currentProductId }: { currentProductId: string }) {
+    const currentProduct = products.find(p => p.id === currentProductId);
+    if (!currentProduct) return null;
+
+    // Simulate browsing history and purchase behavior for the AI
+    const browsingHistory = `User is currently viewing "${currentProduct.name}". They have also shown interest in products related to ${currentProduct.category}.`;
+    const purchaseBehavior = `User has not made any purchases yet.`;
+    
+    let recommendations: string[] = [];
+    try {
+        const result = await personalizedProductRecommendations({
+            browsingHistory,
+            purchaseBehavior,
+            numberOfRecommendations: 3,
+        });
+        recommendations = result.recommendations;
+    } catch (error) {
+        console.error("Failed to get AI recommendations:", error);
+        // Fallback to simple category-based recommendations
+        recommendations = products
+            .filter(p => p.category === currentProduct.category && p.id !== currentProduct.id)
+            .slice(0, 3)
+            .map(p => p.name);
+    }
+    
+    const recommendedProducts = recommendations.map(recName => 
+        products.find(p => p.name.toLowerCase() === recName.toLowerCase())
+    ).filter(p => p !== undefined);
+
+    if (recommendedProducts.length === 0) return null;
+
+    return (
+        <Card>
+            <CardHeader>
+                <CardTitle className="font-headline">You Might Also Like</CardTitle>
+            </CardHeader>
+            <CardContent className="space-y-4">
+                {recommendedProducts.map(product => product && (
+                    <Link href={`/products/${product.id}`} key={product.id} className="flex items-center space-x-4 group">
+                         <div className="relative h-16 w-16 flex-shrink-0 overflow-hidden rounded-md">
+                            <Image src={product.image} alt={product.name} fill className="object-cover" data-ai-hint="digital product" />
+                        </div>
+                        <div>
+                            <p className="font-medium text-sm group-hover:text-primary transition-colors">{product.name}</p>
+                            <p className="text-sm text-primary font-semibold">${product.price.toFixed(2)}</p>
+                        </div>
+                    </Link>
+                ))}
+            </CardContent>
+        </Card>
+    )
+}
