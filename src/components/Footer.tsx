@@ -1,5 +1,5 @@
 import Link from 'next/link';
-import { Linkedin, Facebook } from 'lucide-react';
+import { Linkedin } from 'lucide-react';
 
 const Logo = () => (
     <svg width="32" height="32" viewBox="0 0 150 150" fill="none" xmlns="http://www.w3.org/2000/svg" className="h-8 w-8">
@@ -32,10 +32,7 @@ export default function Footer() {
               AI-powered digital products to elevate your business.
             </p>
             <div className="flex space-x-4 mt-4">
-              <Link href="#" aria-label="Facebook">
-                <Facebook className="h-6 w-6 hover:text-primary transition-colors" />
-              </Link>
-              <Link href="#" aria-label="LinkedIn">
+              <Link href="https://www.linkedin.com/company/ai-amplify-insights" aria-label="LinkedIn" target="_blank" rel="noopener noreferrer">
                 <Linkedin className="h-6 w-6 hover:text-primary transition-colors" />
               </Link>
             </div>
