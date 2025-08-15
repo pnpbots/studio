@@ -1,11 +1,29 @@
 'use client';
 
 import Link from 'next/link';
-import { ShoppingCart, Bot } from 'lucide-react';
+import { ShoppingCart } from 'lucide-react';
 import { Button } from './ui/button';
 import { useCart } from '@/context/CartProvider';
 import CartSheet from './CartSheet';
 import { useState } from 'react';
+
+const Logo = () => (
+    <svg width="32" height="32" viewBox="0 0 150 150" fill="none" xmlns="http://www.w3.org/2000/svg" className="h-8 w-8">
+        <g clipPath="url(#clip0_1_2)">
+            <path d="M93.3333 60.1867V48H117.5V72.1867H105.413L93.3333 60.1867Z" fill="hsl(var(--primary))"/>
+            <path d="M93.3333 89.8133V102H117.5V77.8133H105.413L93.3333 89.8133Z" fill="hsl(var(--primary))"/>
+            <path d="M57.1667 60.1867L45 48H20.8333V72.1867H32.92L57.1667 60.1867Z" fill="hsl(var(--primary))"/>
+            <path d="M57.1667 89.8133L45 102H20.8333V77.8133H32.92L57.1667 89.8133Z" fill="hsl(var(--primary))"/>
+            <path d="M99.5833 75L87.5 63H62.5L75 75L62.5 87H87.5L99.5833 75Z" fill="hsl(var(--primary))"/>
+        </g>
+        <defs>
+            <clipPath id="clip0_1_2">
+                <rect width="100" height="100" fill="white" transform="translate(20.8333 25)"/>
+            </clipPath>
+        </defs>
+    </svg>
+);
+
 
 export default function Header() {
   const { cartCount, isClient } = useCart();
@@ -16,7 +34,7 @@ export default function Header() {
       <header className="sticky top-0 z-50 w-full border-b border-border/40 bg-background/95 backdrop-blur supports-[backdrop-filter]:bg-background/60">
         <div className="container flex h-14 max-w-screen-2xl items-center">
           <Link href="/shop" className="mr-6 flex items-center space-x-2">
-            <Bot className="h-6 w-6 text-primary" />
+            <Logo />
             <span className="font-bold sm:inline-block font-headline">
               Amplify Insights
             </span>

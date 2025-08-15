@@ -1,5 +1,22 @@
 import Link from 'next/link';
-import { Bot, Linkedin, Facebook } from 'lucide-react';
+import { Linkedin, Facebook } from 'lucide-react';
+
+const Logo = () => (
+    <svg width="32" height="32" viewBox="0 0 150 150" fill="none" xmlns="http://www.w3.org/2000/svg" className="h-8 w-8">
+        <g clipPath="url(#clip0_1_2)">
+            <path d="M93.3333 60.1867V48H117.5V72.1867H105.413L93.3333 60.1867Z" fill="hsl(var(--primary))"/>
+            <path d="M93.3333 89.8133V102H117.5V77.8133H105.413L93.3333 89.8133Z" fill="hsl(var(--primary))"/>
+            <path d="M57.1667 60.1867L45 48H20.8333V72.1867H32.92L57.1667 60.1867Z" fill="hsl(var(--primary))"/>
+            <path d="M57.1667 89.8133L45 102H20.8333V77.8133H32.92L57.1667 89.8133Z" fill="hsl(var(--primary))"/>
+            <path d="M99.5833 75L87.5 63H62.5L75 75L62.5 87H87.5L99.5833 75Z" fill="hsl(var(--primary))"/>
+        </g>
+        <defs>
+            <clipPath id="clip0_1_2">
+                <rect width="100" height="100" fill="white" transform="translate(20.8333 25)"/>
+            </clipPath>
+        </defs>
+    </svg>
+);
 
 export default function Footer() {
   return (
@@ -8,7 +25,7 @@ export default function Footer() {
         <div className="grid grid-cols-1 md:grid-cols-4 gap-8">
           <div className="flex flex-col items-start space-y-4">
             <Link href="/" className="flex items-center space-x-2">
-              <Bot className="h-8 w-8 text-primary" />
+              <Logo />
               <span className="text-xl font-bold font-headline">Amplify Insights</span>
             </Link>
             <p className="text-sm text-muted-foreground">
