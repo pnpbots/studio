@@ -33,7 +33,7 @@ export const products: Product[] = [
     longDescription:
       'A ready-to-use Python toolkit utilizing NLTK and Scikit-learn to perform sentiment analysis on text data. Perfect for analyzing product reviews, social media comments, or survey responses. Comes with full documentation, example datasets, and a Jupyter notebook for easy experimentation.',
     price: 79.0,
-    image: 'https://placehold.co/600x400.png',
+    image: 'https://res.cloudinary.com/dt1gjkpyn/image/upload/v1755299852/image_10_cdjoky.jpg',
     category: 'Tools',
     reviews: [
       { rating: 5, text: 'Saved my team weeks of work. Easy to implement and very accurate.', author: 'Alex R.' },
