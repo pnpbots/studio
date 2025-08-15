@@ -11,6 +11,7 @@ interface CartContextType {
   clearCart: () => void;
   cartCount: number;
   cartTotal: number;
+  isClient: boolean;
 }
 
 const CartContext = createContext<CartContextType | undefined>(undefined);
@@ -24,17 +25,22 @@ export const useCart = () => {
 };
 
 export const CartProvider = ({ children }: { children: ReactNode }) => {
-  const [cartItems, setCartItems] = useState<CartItem[]>(() => {
-    if (typeof window !== 'undefined') {
-      const savedCart = localStorage.getItem('cartItems');
-      return savedCart ? JSON.parse(savedCart) : [];
-    }
-    return [];
-  });
+  const [cartItems, setCartItems] = useState<CartItem[]>([]);
+  const [isClient, setIsClient] = useState(false);
 
   useEffect(() => {
-    localStorage.setItem('cartItems', JSON.stringify(cartItems));
-  }, [cartItems]);
+    if (typeof window !== 'undefined') {
+      const savedCart = localStorage.getItem('cartItems');
+      setCartItems(savedCart ? JSON.parse(savedCart) : []);
+      setIsClient(true);
+    }
+  }, []);
+
+  useEffect(() => {
+    if (isClient) {
+      localStorage.setItem('cartItems', JSON.stringify(cartItems));
+    }
+  }, [cartItems, isClient]);
 
   const addToCart = (product: Product) => {
     setCartItems(prevItems => {
@@ -81,6 +87,7 @@ export const CartProvider = ({ children }: { children: ReactNode }) => {
     clearCart,
     cartCount,
     cartTotal,
+    isClient,
   };
 
   return (

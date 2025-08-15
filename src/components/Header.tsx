@@ -8,7 +8,7 @@ import CartSheet from './CartSheet';
 import { useState } from 'react';
 
 export default function Header() {
-  const { cartCount } = useCart();
+  const { cartCount, isClient } = useCart();
   const [isCartOpen, setIsCartOpen] = useState(false);
 
   return (
@@ -35,7 +35,7 @@ export default function Header() {
               aria-label={`Shopping cart with ${cartCount} items`}
             >
               <ShoppingCart className="h-5 w-5" />
-              {cartCount > 0 && (
+              {isClient && cartCount > 0 && (
                 <span className="absolute -top-1 -right-1 flex h-5 w-5 items-center justify-center rounded-full bg-accent text-accent-foreground text-xs font-bold">
                   {cartCount}
                 </span>
