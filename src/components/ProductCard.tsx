@@ -6,7 +6,7 @@ import { Button } from './ui/button';
 import { Card, CardContent, CardFooter, CardHeader, CardTitle } from './ui/card';
 import type { Product } from '@/lib/types';
 import { useCart } from '@/context/CartProvider';
-import { ShoppingCart } from 'lucide-react';
+import { ShoppingCart, Info } from 'lucide-react';
 import { useToast } from '@/hooks/use-toast';
 
 interface ProductCardProps {
@@ -50,10 +50,17 @@ export default function ProductCard({ product }: ProductCardProps) {
       </CardContent>
       <CardFooter className="p-4 pt-0 flex justify-between items-center">
         <p className="text-xl font-bold text-primary">${product.price.toFixed(2)}</p>
-        <Button onClick={handleAddToCart} size="sm">
-          <ShoppingCart className="mr-2 h-4 w-4" />
-          Add to Cart
-        </Button>
+        <div className="flex items-center gap-2">
+            <Button asChild variant="outline" size="icon">
+                <Link href={`/documentation#product-${product.id}`} aria-label="View documentation">
+                    <Info className="h-4 w-4" />
+                </Link>
+            </Button>
+            <Button onClick={handleAddToCart} size="sm">
+            <ShoppingCart className="mr-2 h-4 w-4" />
+            Add to Cart
+            </Button>
+        </div>
       </CardFooter>
     </Card>
   );

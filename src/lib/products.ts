@@ -14,6 +14,17 @@ export const products: Product[] = [
       { rating: 5, text: 'Incredibly insightful. A must-read for anyone in e-commerce.', author: 'Jane D.' },
       { rating: 4, text: 'Great data, well presented.', author: 'John S.' },
     ],
+    includes: [
+        "In-depth PDF report (80+ pages)",
+        "Executive summary with key findings",
+        "High-quality data visualizations and charts",
+        "Case studies of leading e-commerce companies"
+    ],
+    notIncludes: [
+        "Raw data files used for the analysis",
+        "A personal consultation session",
+        "Future quarterly report updates"
+    ]
   },
   {
     id: '2',
@@ -28,6 +39,17 @@ export const products: Product[] = [
       { rating: 5, text: 'Saved my team weeks of work. Easy to implement and very accurate.', author: 'Alex R.' },
       { rating: 5, text: 'Fantastic tool for a reasonable price.', author: 'Samantha B.' },
     ],
+    includes: [
+        "Well-documented Python script",
+        "Jupyter Notebook with examples",
+        "Sample datasets for testing",
+        "Requirements.txt file for dependencies"
+    ],
+    notIncludes: [
+        "Python installation and environment setup support",
+        "Customization of the script for specific needs",
+        "Live technical support"
+    ]
   },
   {
     id: '3',
@@ -42,6 +64,17 @@ export const products: Product[] = [
       { rating: 5, text: 'The best course I have taken on this topic. Highly recommended.', author: 'Michael T.' },
       { rating: 4, text: 'Good content, but I wish there were more advanced modules.', author: 'Emily C.' },
     ],
+    includes: [
+        "10 hours of high-quality video lectures",
+        "Downloadable code samples and projects",
+        "Lifetime access to course materials",
+        "Access to a private student community forum"
+    ],
+    notIncludes: [
+        "One-on-one mentorship",
+        "Certificate of completion",
+        "Software or API access costs for projects"
+    ]
   },
   {
     id: '4',
@@ -55,6 +88,17 @@ export const products: Product[] = [
     reviews: [
       { rating: 5, text: 'The session was invaluable. We now have a clear path forward.', author: 'David L.' },
     ],
+    includes: [
+        "A pre-session questionnaire to tailor the discussion",
+        "A 2-hour video call with a senior AI consultant",
+        "A summary document of the discussion and recommendations",
+        "A recording of the session"
+    ],
+    notIncludes: [
+        "Implementation of the recommendations",
+        "Custom software development",
+        "Follow-up sessions (must be purchased separately)"
+    ]
   },
     {
     id: '5',
@@ -69,6 +113,17 @@ export const products: Product[] = [
       { rating: 4, text: 'A great starting point for our project.', author: 'Chris G.' },
       { rating: 5, text: 'Very well-documented and easy to adapt.', author: 'Maria P.' },
     ],
+    includes: [
+        "TensorFlow model template file",
+        "Data preprocessing scripts",
+        "Model evaluation notebook",
+        "Comprehensive documentation"
+    ],
+    notIncludes: [
+        "Support for model deployment",
+        "Custom feature engineering",
+        "Cloud infrastructure setup"
+    ]
   },
   {
     id: '6',
@@ -82,5 +137,16 @@ export const products: Product[] = [
     reviews: [
       { rating: 5, text: 'This e-book completely changed how I interact with AI.', author: 'Ben K.' },
     ],
+    includes: [
+        "PDF e-book (120+ pages)",
+        "A library of reusable prompt templates",
+        "Examples for various LLMs (Gemini, GPT-4, etc.)",
+        "Free updates with new techniques"
+    ],
+    notIncludes: [
+        "Access to paid AI models or APIs",
+        "Personalized prompt review or creation",
+        "Video content"
+    ]
   },
 ];

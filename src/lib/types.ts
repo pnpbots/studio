@@ -11,6 +11,8 @@ export interface Product {
     text: string;
     author: string;
   }[];
+  includes: string[];
+  notIncludes: string[];
 }
 
 export interface CartItem {
