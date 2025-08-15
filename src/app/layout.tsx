@@ -8,6 +8,7 @@ import Footer from '@/components/Footer';
 export const metadata: Metadata = {
   title: 'Amplify Insights',
   description: 'AI-powered digital products store',
+  icons: [],
 };
 
 export default function RootLayout({
