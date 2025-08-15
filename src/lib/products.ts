@@ -83,7 +83,7 @@ export const products: Product[] = [
     longDescription:
       'Book a 2-hour strategic consulting session with one of our senior AI experts. We will help you identify opportunities for AI in your business, create a roadmap for implementation, and answer your most pressing questions. Ideal for startups and small businesses looking to leverage AI.',
     price: 499.0,
-    image: 'https://placehold.co/600x400.png',
+    image: 'https://res.cloudinary.com/dt1gjkpyn/image/upload/v1755300318/image_29_rbvebc.jpg',
     category: 'Consulting',
     reviews: [
       { rating: 5, text: 'The session was invaluable. We now have a clear path forward.', author: 'David L.' },
