@@ -1,11 +1,20 @@
 'use client';
 
 import Link from 'next/link';
-import { ShoppingCart } from 'lucide-react';
+import { ShoppingCart, Languages } from 'lucide-react';
 import { Button } from './ui/button';
 import { useCart } from '@/context/CartProvider';
 import CartSheet from './CartSheet';
 import { useState } from 'react';
+import { useI18n, useCurrentLocale } from '@/locales/client';
+import {
+  DropdownMenu,
+  DropdownMenuContent,
+  DropdownMenuItem,
+  DropdownMenuTrigger,
+} from "@/components/ui/dropdown-menu";
+import { useRouter, usePathname } from 'next/navigation';
+
 
 const Logo = () => (
     <svg width="32" height="32" viewBox="0 0 150 150" fill="none" xmlns="http://www.w3.org/2000/svg" className="h-8 w-8">
@@ -28,6 +37,15 @@ const Logo = () => (
 export default function Header() {
   const { cartCount, isClient } = useCart();
   const [isCartOpen, setIsCartOpen] = useState(false);
+  const t = useI18n();
+  const router = useRouter();
+  const pathname = usePathname();
+  const currentLocale = useCurrentLocale();
+
+  const changeLocale = (newLocale: 'en' | 'es') => {
+    const newPath = pathname.replace(`/${currentLocale}`, `/${newLocale}`);
+    router.push(newPath);
+  };
 
   return (
     <>
@@ -40,11 +58,23 @@ export default function Header() {
             </span>
           </Link>
           <nav className="hidden md:flex items-center space-x-6 text-sm font-medium">
-            <Link href="/shop">Shop</Link>
-            <Link href="/terms">Terms</Link>
-            <Link href="/refund-policy">Refund Policy</Link>
+            <Link href="/shop">{t('header.shop')}</Link>
+            <Link href="/terms">{t('header.terms')}</Link>
+            <Link href="/refund-policy">{t('header.refund_policy')}</Link>
           </nav>
-          <div className="flex flex-1 items-center justify-end space-x-4">
+          <div className="flex flex-1 items-center justify-end space-x-2">
+            <DropdownMenu>
+              <DropdownMenuTrigger asChild>
+                <Button variant="ghost" size="icon">
+                  <Languages className="h-5 w-5" />
+                </Button>
+              </DropdownMenuTrigger>
+              <DropdownMenuContent>
+                <DropdownMenuItem onSelect={() => changeLocale('en')}>English</DropdownMenuItem>
+                <DropdownMenuItem onSelect={() => changeLocale('es')}>Español</DropdownMenuItem>
+              </DropdownMenuContent>
+            </DropdownMenu>
+
             <Button
               variant="ghost"
               size="icon"

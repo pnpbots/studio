@@ -8,6 +8,7 @@ import type { Product } from '@/lib/types';
 import { useCart } from '@/context/CartProvider';
 import { ShoppingCart, Info } from 'lucide-react';
 import { useToast } from '@/hooks/use-toast';
+import { useI18n } from '@/locales/client';
 
 interface ProductCardProps {
   product: Product;
@@ -16,12 +17,13 @@ interface ProductCardProps {
 export default function ProductCard({ product }: ProductCardProps) {
   const { addToCart } = useCart();
   const { toast } = useToast();
+  const t = useI18n();
 
   const handleAddToCart = () => {
     addToCart(product);
     toast({
-      title: "Added to cart",
-      description: `${product.name} has been added to your cart.`,
+      title: t('product_card.added_to_cart_title'),
+      description: t('product_card.added_to_cart_description', { productName: product.name }),
     });
   };
 
@@ -52,13 +54,13 @@ export default function ProductCard({ product }: ProductCardProps) {
         <p className="text-xl font-bold text-primary">${product.price.toFixed(2)}</p>
         <div className="flex items-center gap-2">
             <Button asChild variant="outline" size="icon">
-                <Link href={`/documentation#product-${product.id}`} aria-label="View documentation">
+                <Link href={`/documentation#product-${product.id}`} aria-label={t('product_card.view_documentation')}>
                     <Info className="h-4 w-4" />
                 </Link>
             </Button>
             <Button onClick={handleAddToCart} size="sm">
             <ShoppingCart className="mr-2 h-4 w-4" />
-            Add to Cart
+            {t('product_card.add_to_cart')}
             </Button>
         </div>
       </CardFooter>

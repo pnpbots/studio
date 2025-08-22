@@ -8,12 +8,14 @@ import {
   SelectValue,
 } from '@/components/ui/select';
 import { Input } from '@/components/ui/input';
+import { getI18n } from '@/locales/server';
 
-export default function ShopPage({
+export default async function ShopPage({
   searchParams,
 }: {
   searchParams: { [key: string]: string | string[] | undefined };
 }) {
+  const t = await getI18n();
   let filteredProducts = [...products];
 
   // Category filtering
@@ -54,10 +56,10 @@ export default function ShopPage({
     <div className="container mx-auto px-4 py-8">
       <div className="mb-12 text-center">
         <h1 className="text-4xl font-extrabold tracking-tight lg:text-5xl font-headline">
-          Digital Products for the AI Era
+          {t('shop.title')}
         </h1>
         <p className="mt-4 text-lg text-muted-foreground max-w-2xl mx-auto">
-          Explore our curated selection of AI-powered reports, tools, and courses designed to give you a competitive edge.
+          {t('shop.description')}
         </p>
       </div>
 
@@ -66,7 +68,7 @@ export default function ShopPage({
           <Input
             type="search"
             name="search"
-            placeholder="Search products..."
+            placeholder={t('shop.search_placeholder')}
             defaultValue={searchParams.search}
             className="w-full"
           />
@@ -75,10 +77,10 @@ export default function ShopPage({
         <form className="flex gap-4">
           <Select name="category" defaultValue={(searchParams.category as string) || 'all'}>
             <SelectTrigger className="w-[180px]">
-              <SelectValue placeholder="All Categories" />
+              <SelectValue placeholder={t('shop.all_categories')} />
             </SelectTrigger>
             <SelectContent>
-              <SelectItem value="all">All Categories</SelectItem>
+              <SelectItem value="all">{t('shop.all_categories')}</SelectItem>
               {categories.map(category => (
                 <SelectItem key={category} value={category}>{category}</SelectItem>
               ))}
@@ -87,17 +89,17 @@ export default function ShopPage({
           
           <Select name="sort" defaultValue={searchParams.sort as string}>
             <SelectTrigger className="w-[180px]">
-              <SelectValue placeholder="Sort by" />
+              <SelectValue placeholder={t('shop.sort_by')} />
             </SelectTrigger>
             <SelectContent>
-              <SelectItem value="relevance">Relevance</SelectItem>
-              <SelectItem value="price-asc">Price: Low to High</SelectItem>
-              <SelectItem value="price-desc">Price: High to Low</SelectItem>
-              <SelectItem value="name-asc">Name</SelectItem>
+              <SelectItem value="relevance">{t('shop.relevance')}</SelectItem>
+              <SelectItem value="price-asc">{t('shop.price_low_high')}</SelectItem>
+              <SelectItem value="price-desc">{t('shop.price_high_low')}</SelectItem>
+              <SelectItem value="name-asc">{t('shop.name')}</SelectItem>
             </SelectContent>
           </Select>
           
-          <button type="submit" className="hidden">Apply</button>
+          <button type="submit" className="hidden">{t('shop.apply')}</button>
         </form>
       </div>
 
@@ -109,8 +111,8 @@ export default function ShopPage({
         </div>
       ) : (
         <div className="text-center py-16">
-            <h2 className="text-2xl font-semibold">No Products Found</h2>
-            <p className="text-muted-foreground mt-2">Try adjusting your filters or search terms.</p>
+            <h2 className="text-2xl font-semibold">{t('shop.no_products_found')}</h2>
+            <p className="text-muted-foreground mt-2">{t('shop.no_products_description')}</p>
         </div>
       )}
     </div>

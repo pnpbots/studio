@@ -1,5 +1,6 @@
 import Link from 'next/link';
 import { Linkedin } from 'lucide-react';
+import { getI18n } from '@/locales/server';
 
 const Logo = () => (
     <svg width="32" height="32" viewBox="0 0 150 150" fill="none" xmlns="http://www.w3.org/2000/svg" className="h-8 w-8">
@@ -18,7 +19,9 @@ const Logo = () => (
     </svg>
 );
 
-export default function Footer() {
+export default async function Footer() {
+  const t = await getI18n();
+
   return (
     <footer className="bg-secondary text-secondary-foreground">
       <div className="container mx-auto px-6 py-12">
@@ -29,7 +32,7 @@ export default function Footer() {
               <span className="text-xl font-bold font-headline">Amplify Insights</span>
             </Link>
             <p className="text-sm text-muted-foreground">
-              AI-powered digital products to elevate your business.
+              {t('footer.tagline')}
             </p>
             <div className="flex space-x-4 mt-4">
               <Link href="https://www.linkedin.com/company/ai-amplify-insights" aria-label="LinkedIn" target="_blank" rel="noopener noreferrer">
@@ -38,32 +41,32 @@ export default function Footer() {
             </div>
           </div>
           <div>
-            <h3 className="font-semibold tracking-wide uppercase">Shop</h3>
+            <h3 className="font-semibold tracking-wide uppercase">{t('footer.shop')}</h3>
             <ul className="mt-4 space-y-2">
-              <li><Link href="/shop?category=Reports" className="text-sm hover:text-primary transition-colors">Reports</Link></li>
-              <li><Link href="/shop?category=Tools" className="text-sm hover:text-primary transition-colors">Tools</Link></li>
-              <li><Link href="/shop?category=Courses" className="text-sm hover:text-primary transition-colors">Courses</Link></li>
-              <li><Link href="/shop?category=Consulting" className="text-sm hover:text-primary transition-colors">Consulting</Link></li>
+              <li><Link href="/shop?category=Reports" className="text-sm hover:text-primary transition-colors">{t('footer.reports')}</Link></li>
+              <li><Link href="/shop?category=Tools" className="text-sm hover:text-primary transition-colors">{t('footer.tools')}</Link></li>
+              <li><Link href="/shop?category=Courses" className="text-sm hover:text-primary transition-colors">{t('footer.courses')}</Link></li>
+              <li><Link href="/shop?category=Consulting" className="text-sm hover:text-primary transition-colors">{t('footer.consulting')}</Link></li>
             </ul>
           </div>
           <div>
-            <h3 className="font-semibold tracking-wide uppercase">Support</h3>
+            <h3 className="font-semibold tracking-wide uppercase">{t('footer.support')}</h3>
             <ul className="mt-4 space-y-2">
-              <li><Link href="/contact" className="text-sm hover:text-primary transition-colors">Contact Us</Link></li>
-              <li><Link href="/faq" className="text-sm hover:text-primary transition-colors">FAQ</Link></li>
+              <li><Link href="/contact" className="text-sm hover:text-primary transition-colors">{t('footer.contact_us')}</Link></li>
+              <li><Link href="/faq" className="text-sm hover:text-primary transition-colors">{t('footer.faq')}</Link></li>
             </ul>
           </div>
           <div>
-            <h3 className="font-semibold tracking-wide uppercase">Legal</h3>
+            <h3 className="font-semibold tracking-wide uppercase">{t('footer.legal')}</h3>
             <ul className="mt-4 space-y-2">
-              <li><Link href="/terms" className="text-sm hover:text-primary transition-colors">Terms of Service</Link></li>
-              <li><Link href="/refund-policy" className="text-sm hover:text-primary transition-colors">Refund Policy</Link></li>
-              <li><Link href="#" className="text-sm hover:text-primary transition-colors">Privacy Policy</Link></li>
+              <li><Link href="/terms" className="text-sm hover:text-primary transition-colors">{t('footer.terms_of_service')}</Link></li>
+              <li><Link href="/refund-policy" className="text-sm hover:text-primary transition-colors">{t('footer.refund_policy')}</Link></li>
+              <li><Link href="#" className="text-sm hover:text-primary transition-colors">{t('footer.privacy_policy')}</Link></li>
             </ul>
           </div>
         </div>
         <div className="mt-12 pt-8 border-t border-border text-center text-sm text-muted-foreground">
-          <p>&copy; {new Date().getFullYear()} Amplify Insights LLC. All rights reserved.</p>
+          <p>{t('footer.copyright', { year: new Date().getFullYear() })}</p>
         </div>
       </div>
     </footer>
