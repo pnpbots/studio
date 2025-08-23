@@ -7,19 +7,21 @@ import StarRating from '@/components/StarRating';
 import { Separator } from '@/components/ui/separator';
 import AddToCartButton from '@/components/AddToCartButton';
 import RecommendedProducts from '@/components/RecommendedProducts';
+import { setStaticParamsLocale } from 'next-international/server';
 
-export async function generateStaticParams() {
+export async function generateStaticParams({ params }: { params: { locale: string }}) {
+  setStaticParamsLocale(params.locale);
   const locales = ['en', 'es'];
   const productIds = products.map(product => product.id);
 
-  const params: { locale: string, id: string }[] = [];
+  const staticParams: { locale: string, id: string }[] = [];
   locales.forEach(locale => {
     productIds.forEach(id => {
-      params.push({ locale, id });
+      staticParams.push({ locale, id });
     });
   });
 
-  return params;
+  return staticParams;
 }
 
 export default function ProductDetailPage({ params }: { params: { id: string } }) {
