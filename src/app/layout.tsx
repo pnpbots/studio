@@ -1,10 +1,5 @@
 import type { Metadata } from 'next';
 import './globals.css';
-import { Toaster } from '@/components/ui/toaster';
-import { CartProvider } from '@/context/CartProvider';
-import Header from '@/components/Header';
-import Footer from '@/components/Footer';
-import { I18nProviderClient } from '@/locales/client';
 
 export const metadata: Metadata = {
   title: 'Amplify Insights',
@@ -14,10 +9,8 @@ export const metadata: Metadata = {
 
 export default function RootLayout({
   children,
-  params: { locale }
 }: Readonly<{
   children: React.ReactNode;
-  params: { locale: string };
 }>) {
   // This component now handles the main layout structure, 
   // but doesn't have locale information. We will use the [locale] layout instead.
