@@ -1,3 +1,5 @@
+'use client';
+
 import ProductCard from '@/components/ProductCard';
 import { products } from '@/lib/products';
 import {
@@ -8,26 +10,30 @@ import {
   SelectValue,
 } from '@/components/ui/select';
 import { Input } from '@/components/ui/input';
-import { getI18n } from '@/locales/server';
+import { useI18n } from '@/locales/client';
+import { useRouter, useSearchParams } from 'next/navigation';
 
-export default async function ShopPage({
-  searchParams,
-}: {
-  searchParams: { [key: string]: string | string[] | undefined };
-}) {
-  const t = await getI18n();
+export default function ShopPage() {
+  const t = useI18n();
+  const router = useRouter();
+  const searchParams = useSearchParams();
+
   let filteredProducts = [...products];
 
+  const category = searchParams.get('category');
+  const search = searchParams.get('search');
+  const sort = searchParams.get('sort');
+
   // Category filtering
-  if (searchParams.category && typeof searchParams.category === 'string' && searchParams.category !== 'all') {
+  if (category && category !== 'all') {
     filteredProducts = filteredProducts.filter(
-      p => p.category === searchParams.category
+      p => p.category === category
     );
   }
 
   // Search filtering
-  if (searchParams.search && typeof searchParams.search === 'string') {
-    const searchTerm = searchParams.search.toLowerCase();
+  if (search) {
+    const searchTerm = search.toLowerCase();
     filteredProducts = filteredProducts.filter(
       p =>
         p.name.toLowerCase().includes(searchTerm) ||
@@ -36,8 +42,8 @@ export default async function ShopPage({
   }
 
   // Sorting
-  if (searchParams.sort) {
-    switch (searchParams.sort) {
+  if (sort) {
+    switch (sort) {
       case 'price-asc':
         filteredProducts.sort((a, b) => a.price - b.price);
         break;
@@ -48,6 +54,25 @@ export default async function ShopPage({
         filteredProducts.sort((a, b) => a.name.localeCompare(b.name));
         break;
     }
+  }
+  
+  const handleFilterChange = (e: React.FormEvent<HTMLFormElement>) => {
+    e.preventDefault();
+    const formData = new FormData(e.currentTarget);
+    const newParams = new URLSearchParams(searchParams.toString());
+    
+    // Set values from form, deleting if empty
+    (formData.get('search') ? newParams.set('search', formData.get('search') as string) : newParams.delete('search'));
+    (formData.get('category') ? newParams.set('category', formData.get('category') as string) : newParams.delete('category'));
+    (formData.get('sort') ? newParams.set('sort', formData.get('sort') as string) : newParams.delete('sort'));
+    
+    router.push(`?${newParams.toString()}`);
+  }
+
+  const handleSelectChange = (name: string, value: string) => {
+    const newParams = new URLSearchParams(searchParams.toString());
+    newParams.set(name, value);
+    router.push(`?${newParams.toString()}`);
   }
 
   const categories = [...new Set(products.map(p => p.category))];
@@ -64,30 +89,30 @@ export default async function ShopPage({
       </div>
 
       <div className="mb-8 flex flex-col md:flex-row gap-4">
-        <form className="flex-1">
+        <form onChange={handleFilterChange} className="flex-1">
           <Input
             type="search"
             name="search"
             placeholder={t('shop.search_placeholder')}
-            defaultValue={searchParams.search}
+            defaultValue={search || ''}
             className="w-full"
           />
         </form>
 
-        <form className="flex gap-4">
-          <Select name="category" defaultValue={(searchParams.category as string) || 'all'}>
+        <div className="flex gap-4">
+          <Select name="category" defaultValue={category || 'all'} onValueChange={(value) => handleSelectChange('category', value)}>
             <SelectTrigger className="w-[180px]">
               <SelectValue placeholder={t('shop.all_categories')} />
             </SelectTrigger>
             <SelectContent>
               <SelectItem value="all">{t('shop.all_categories')}</SelectItem>
-              {categories.map(category => (
-                <SelectItem key={category} value={category}>{category}</SelectItem>
+              {categories.map(cat => (
+                <SelectItem key={cat} value={cat}>{cat}</SelectItem>
               ))}
             </SelectContent>
           </Select>
           
-          <Select name="sort" defaultValue={searchParams.sort as string}>
+          <Select name="sort" defaultValue={sort || 'relevance'} onValueChange={(value) => handleSelectChange('sort', value)}>
             <SelectTrigger className="w-[180px]">
               <SelectValue placeholder={t('shop.sort_by')} />
             </SelectTrigger>
@@ -98,9 +123,7 @@ export default async function ShopPage({
               <SelectItem value="name-asc">{t('shop.name')}</SelectItem>
             </SelectContent>
           </Select>
-          
-          <button type="submit" className="hidden">{t('shop.apply')}</button>
-        </form>
+        </div>
       </div>
 
       {filteredProducts.length > 0 ? (
