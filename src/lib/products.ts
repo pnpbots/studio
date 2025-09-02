@@ -3,150 +3,210 @@ import type { Product } from './types';
 export const products: Product[] = [
   {
     id: '1',
-    name: 'AI-Powered E-commerce Report Q3 2024',
-    description: 'An in-depth report on the impact of AI in the e-commerce sector for Q3 2024.',
+    name: 'AI Chatbot for WhatsApp / Website',
+    description: 'Pre-trained to answer FAQs, take orders, and book appointments.',
     longDescription:
-      'This comprehensive report provides a detailed analysis of how artificial intelligence is shaping the e-commerce landscape in the third quarter of 2024. It covers emerging trends, investment opportunities, and case studies of successful AI implementation in online retail. A must-read for business owners, investors, and marketers.',
-    price: 199.99,
-    image: 'https://res.cloudinary.com/dt1gjkpyn/image/upload/v1755299856/image_5_pvmkv6.jpg',
-    category: 'Reports',
-    reviews: [
-      { rating: 5, text: 'Incredibly insightful. A must-read for anyone in e-commerce.', author: 'Jane D.' },
-      { rating: 4, text: 'Great data, well presented.', author: 'John S.' },
-    ],
+      'A ready-to-use AI Chatbot for your WhatsApp or website, pre-trained to handle frequently asked questions, take customer orders, and book appointments. This tool helps you automate customer interactions and improve response times. Delivery Time: 3–5 days.',
+    price: 149.99,
+    image: 'https://picsum.photos/600/400',
+    category: 'Automation Tools',
+    reviews: [],
     includes: [
-        "In-depth PDF report (80+ pages)",
-        "Executive summary with key findings",
-        "High-quality data visualizations and charts",
-        "Case studies of leading e-commerce companies"
+        "Full setup and integration",
+        "Custom branding to match your business",
+        "1-month of support"
     ],
     notIncludes: [
-        "Raw data files used for the analysis",
-        "A personal consultation session",
-        "Future quarterly report updates"
+        "WhatsApp API subscription fees",
+        "Advanced custom conversational flows"
     ]
   },
   {
     id: '2',
-    name: 'Python Sentiment Analysis Toolkit',
-    description: 'A pre-built Python script to analyze customer feedback from any text source.',
+    name: 'Landing Page + Lead Capture Form',
+    description: 'A one-page website with business info, contact form, and Google Maps.',
     longDescription:
-      'A ready-to-use Python toolkit utilizing NLTK and Scikit-learn to perform sentiment analysis on text data. Perfect for analyzing product reviews, social media comments, or survey responses. Comes with full documentation, example datasets, and a Jupyter notebook for easy experimentation.',
-    price: 79.0,
-    image: 'https://res.cloudinary.com/dt1gjkpyn/image/upload/v1755299852/image_10_cdjoky.jpg',
-    category: 'Tools',
-    reviews: [
-      { rating: 5, text: 'Saved my team weeks of work. Easy to implement and very accurate.', author: 'Alex R.' },
-      { rating: 5, text: 'Fantastic tool for a reasonable price.', author: 'Samantha B.' },
-    ],
+      'Get a professional one-page website to showcase your business. It includes your business information, a lead capture contact form, and an integrated Google Map. Perfect for establishing your online presence quickly. Delivery Time: 5–7 days.',
+    price: 199.99,
+    image: 'https://picsum.photos/600/400',
+    category: 'Marketing Tools',
+    reviews: [],
     includes: [
-        "Well-documented Python script",
-        "Jupyter Notebook with examples",
-        "Sample datasets for testing",
-        "Requirements.txt file for dependencies"
+        "Mobile-optimized design",
+        "Custom domain setup assistance",
+        "Email notifications for new leads"
     ],
     notIncludes: [
-        "Python installation and environment setup support",
-        "Customization of the script for specific needs",
-        "Live technical support"
+        "Domain name and hosting costs",
+        "E-commerce functionality"
     ]
   },
   {
     id: '3',
-    name: 'Intro to Generative AI Course',
-    description: 'Master the fundamentals of generative AI and large language models.',
+    name: 'AI Social Media Content Kit',
+    description: '30 ready-made branded posts with captions, hashtags, and images.',
     longDescription:
-      'This online course covers the core concepts of generative AI, from foundational models to advanced prompt engineering techniques. Includes 10 hours of video content, hands-on projects, and access to a private community forum. Suitable for beginners and intermediates.',
-    price: 249.0,
-    image: 'https://res.cloudinary.com/dt1gjkpyn/image/upload/v1755299848/image_18_n9tulk.jpg',
-    category: 'Courses',
-    reviews: [
-      { rating: 5, text: 'The best course I have taken on this topic. Highly recommended.', author: 'Michael T.' },
-      { rating: 4, text: 'Good content, but I wish there were more advanced modules.', author: 'Emily C.' },
-    ],
+      'Kickstart your social media presence with a kit of 30 ready-made, professionally branded posts. Each post comes complete with engaging captions, relevant hashtags, and high-quality images, all tailored to your business. Delivery Time: 3–5 days.',
+    price: 99.99,
+    image: 'https://picsum.photos/600/400',
+    category: 'Marketing Tools',
+    reviews: [],
     includes: [
-        "10 hours of high-quality video lectures",
-        "Downloadable code samples and projects",
-        "Lifetime access to course materials",
-        "Access to a private student community forum"
+        "30 ready-to-publish social media posts",
+        "Editable Canva templates for future use",
+        "A content publishing calendar"
     ],
     notIncludes: [
-        "One-on-one mentorship",
-        "Certificate of completion",
-        "Software or API access costs for projects"
+        "Social media account management",
+        "Scheduling or posting services"
     ]
   },
   {
     id: '4',
-    name: 'AI Strategy Consulting Package',
-    description: 'A 2-hour one-on-one consulting session with an AI expert.',
+    name: 'Automated Email & WhatsApp Campaign',
+    description: 'Automatic messages for promotions, birthdays, and reminders.',
     longDescription:
-      'Book a 2-hour strategic consulting session with one of our senior AI experts. We will help you identify opportunities for AI in your business, create a roadmap for implementation, and answer your most pressing questions. Ideal for startups and small businesses looking to leverage AI.',
-    price: 499.0,
-    image: 'https://res.cloudinary.com/dt1gjkpyn/image/upload/v1755300318/image_29_rbvebc.jpg',
-    category: 'Consulting',
-    reviews: [
-      { rating: 5, text: 'The session was invaluable. We now have a clear path forward.', author: 'David L.' },
-    ],
+      'Engage your customers with automated email and WhatsApp campaigns. We will set up automatic messages for special promotions, customer birthdays, and appointment reminders to keep your audience engaged and informed. Delivery Time: 5–7 days.',
+    price: 179.99,
+    image: 'https://picsum.photos/600/400',
+    category: 'Automation Tools',
+    reviews: [],
     includes: [
-        "A pre-session questionnaire to tailor the discussion",
-        "A 2-hour video call with a senior AI consultant",
-        "A summary document of the discussion and recommendations",
-        "A recording of the session"
+        "Setup in Mailchimp or WhatsApp Business API",
+        "3 ready-to-use campaign templates (e.g., welcome, promo, birthday)",
+        "Audience segmentation for targeted messages"
     ],
     notIncludes: [
-        "Implementation of the recommendations",
-        "Custom software development",
-        "Follow-up sessions (must be purchased separately)"
+        "Cost of Mailchimp subscription or WhatsApp API fees",
+        "Content creation for additional campaigns"
     ]
   },
     {
     id: '5',
-    name: 'Predictive Analytics Model Template',
-    description: 'A ready-to-use template for building predictive models with TensorFlow.',
+    name: 'AI Review & Reputation Manager',
+    description: 'Monitors and responds to reviews on Google/Facebook.',
     longDescription:
-      'Jumpstart your predictive analytics projects with our pre-built TensorFlow template. This package includes a well-structured codebase for data preprocessing, model training, and evaluation. Suitable for predicting customer churn, sales forecasting, and more. Full documentation included.',
-    price: 129.0,
-    image: 'https://res.cloudinary.com/dt1gjkpyn/image/upload/v1755299846/image_22_ra8m7p.jpg',
-    category: 'Tools',
-    reviews: [
-      { rating: 4, text: 'A great starting point for our project.', author: 'Chris G.' },
-      { rating: 5, text: 'Very well-documented and easy to adapt.', author: 'Maria P.' },
-    ],
+      "Protect your online reputation with our AI-powered review manager. The system actively monitors reviews on Google and Facebook and can generate draft responses, helping you stay on top of customer feedback effortlessly. Delivery Time: 2 days.",
+    price: 89.99,
+    image: 'https://picsum.photos/600/400',
+    category: 'Reputation Management',
+    reviews: [],
     includes: [
-        "TensorFlow model template file",
-        "Data preprocessing scripts",
-        "Model evaluation notebook",
-        "Comprehensive documentation"
+        "Initial setup and connection to your accounts",
+        "1-month of automated review tracking",
+        "A weekly summary report"
     ],
     notIncludes: [
-        "Support for model deployment",
-        "Custom feature engineering",
-        "Cloud infrastructure setup"
+        "Manual posting of responses",
+        "Handling of customer disputes"
     ]
   },
   {
     id: '6',
-    name: 'Advanced Prompt Engineering Guide',
-    description: 'An e-book covering advanced techniques for interacting with LLMs.',
+    name: 'Digital Menu / Catalog with QR Code',
+    description: 'An interactive online menu or product catalog in multiple languages.',
     longDescription:
-      "Take your prompt engineering skills to the next level. This e-book delves into advanced strategies like chain-of-thought, few-shot prompting, and function calling to get the most out of models like Gemini and GPT-4. Includes practical examples and a library of reusable prompts.",
-    price: 49.99,
-    image: 'https://res.cloudinary.com/dt1gjkpyn/image/upload/v1755300338/image_30_jw0mja.jpg',
-    category: 'Reports',
-    reviews: [
-      { rating: 5, text: 'This e-book completely changed how I interact with AI.', author: 'Ben K.' },
-    ],
+      "Modernize your business with a digital menu or product catalog, accessible via a QR code. Features support for multiple languages and easy updates. We provide hosting and QR code stickers to get you started. Delivery Time: 3 days.",
+    price: 79.99,
+    image: 'https://picsum.photos/600/400',
+    category: 'Business Tools',
+    reviews: [],
     includes: [
-        "PDF e-book (120+ pages)",
-        "A library of reusable prompt templates",
-        "Examples for various LLMs (Gemini, GPT-4, etc.)",
-        "Free updates with new techniques"
+        "1-year of free hosting",
+        "Physical QR code stickers for your premises",
+        "Basic SEO optimization to help customers find you"
     ],
     notIncludes: [
-        "Access to paid AI models or APIs",
-        "Personalized prompt review or creation",
-        "Video content"
+        "Product photography",
+        "Manual data entry of all menu/catalog items"
     ]
   },
+  {
+    id: '7',
+    name: 'AI Blog & SEO Writer',
+    description: '4 blog articles optimized for local search keywords.',
+    longDescription:
+      "Boost your website's search engine ranking with 4 professionally written blog articles. Our AI-assisted process identifies relevant local keywords and creates high-quality, optimized content to attract more customers. Delivery Time: 5 days.",
+    price: 159.99,
+    image: 'https://picsum.photos/600/400',
+    category: 'Marketing Tools',
+    reviews: [],
+    includes: [
+        "Initial keyword research for your business area",
+        "4 SEO-optimized blog articles (500-800 words each)",
+        "SEO-friendly titles and meta descriptions"
+    ],
+    notIncludes: [
+        "Blog posting and formatting on your website",
+        "Ongoing SEO performance tracking"
+    ]
+  },
+  {
+    id: '8',
+    name: 'Quote & Invoice Generator',
+    description: 'Automatic PDF quotes and invoices sent by email.',
+    longDescription:
+      'Streamline your billing process with an automated quote and invoice generator. Create and send professional, branded PDF documents to your clients via email, with all your data stored securely in the cloud. Delivery Time: 3 days.',
+    price: 129.99,
+    image: 'https://picsum.photos/600/400',
+    category: 'Business Tools',
+    reviews: [],
+    includes: [
+        "Custom branding with your logo",
+        "Customizable templates for quotes and invoices",
+        "Cloud storage for your documents"
+    ],
+    notIncludes: [
+        "Integration with accounting software (e.g., QuickBooks)",
+        "Payment processing gateway"
+    ]
+  },
+  {
+    id: '9',
+    name: 'Starter Visibility Pack',
+    description: 'For cafes, local shops, and barbers. Includes Landing page, QR menu/catalog, and Google Maps setup.',
+    longDescription: 'The perfect package for new businesses or those needing an online presence. Includes a landing page, a QR-accessible digital menu or catalog, and a professional Google Maps setup to get you noticed. Ideal for cafes, local shops, and barbers.',
+    price: 129,
+    image: 'https://picsum.photos/600/400',
+    category: 'Bundled Packages',
+    reviews: [],
+    includes: ['Landing Page + Lead Capture Form', 'Digital Menu / Catalog with QR Code', 'Google Maps professional setup'],
+    notIncludes: ['Domain and hosting costs', 'Social media setup']
+  },
+  {
+    id: '10',
+    name: 'Customer Magnet Pack',
+    description: 'For clinics, salons, and real estate. Includes Chatbot, Email/WhatsApp automation, and 30 social posts.',
+    longDescription: 'Attract and retain more customers with this powerful automation and content package. Includes an AI chatbot, automated marketing campaigns via Email/WhatsApp, and a full month of social media content. Ideal for service-based businesses like clinics, salons, and real estate agencies.',
+    price: 229,
+    image: 'https://picsum.photos/600/400',
+    category: 'Bundled Packages',
+    reviews: [],
+    includes: ['AI Chatbot for WhatsApp / Website', 'Automated Email & WhatsApp Campaign', 'AI Social Media Content Kit'],
+    notIncludes: ['Ad spend for campaigns', 'Platform subscription fees (e.g. Mailchimp)']
+  },
+  {
+    id: '11',
+    name: 'Local Authority Pack',
+    description: 'For hotels, lawyers, and gyms. Includes SEO blog articles, Review manager, and a Social media kit.',
+    longDescription: 'Establish your business as a leader in your local area. This package combines content marketing, reputation management, and social media presence to build trust and authority. Perfect for hotels, lawyers, gyms, and other professional services.',
+    price: 199,
+    image: 'https://picsum.photos/600/400',
+    category: 'Bundled Packages',
+    reviews: [],
+    includes: ['AI Blog & SEO Writer', 'AI Review & Reputation Manager', 'AI Social Media Content Kit'],
+    notIncludes: ['Website hosting', 'Ongoing SEO monitoring']
+  },
+  {
+    id: '12',
+    name: 'Full Digital Makeover',
+    description: 'For restaurants, e-commerce, and agencies. Includes all 8 tools and 2 months of automation support.',
+    longDescription: 'The ultimate all-in-one solution for a complete digital transformation. This package includes all 8 of our powerful AI tools, plus two months of dedicated support for our automation services to ensure a smooth and successful implementation. Ideal for established businesses like restaurants, e-commerce stores, and agencies.',
+    price: 449,
+    image: 'https://picsum.photos/600/400',
+    category: 'Bundled Packages',
+    reviews: [],
+    includes: ['All 8 individual AI tools', '2 months of premium automation support', 'Priority service queue'],
+    notIncludes: ['Third-party software subscription costs', 'Custom development work']
+  }
 ];
