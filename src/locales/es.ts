@@ -3,7 +3,9 @@ export default {
   header: {
       shop: 'Tienda',
       terms: 'Términos',
-      refund_policy: 'Política de Reembolso'
+      refund_policy: 'Política de Reembolso',
+      documentation: 'Documentación',
+      contact_us: 'Contacto'
   },
   footer: {
       tagline: 'Productos digitales impulsados por IA para elevar su negocio.',

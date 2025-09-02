@@ -36,7 +36,7 @@ export default function ProductCard({ product }: ProductCardProps) {
   return (
     <Card className="flex flex-col h-full overflow-hidden transition-all duration-300 hover:shadow-lg hover:-translate-y-1">
       <CardHeader className="p-0">
-        <Link href={`/products/${product.id}`} className="block">
+        <Link href={`/${locale}/products/${product.id}`} className="block">
           <Image
             src={product.image}
             alt={name}
@@ -50,7 +50,7 @@ export default function ProductCard({ product }: ProductCardProps) {
       <CardContent className="p-4 flex-grow">
         <p className="text-sm text-muted-foreground mb-1">{category}</p>
         <CardTitle className="text-lg leading-snug">
-          <Link href={`/products/${product.id}`} className="hover:text-primary transition-colors">
+          <Link href={`/${locale}/products/${product.id}`} className="hover:text-primary transition-colors">
             {name}
           </Link>
         </CardTitle>
@@ -60,7 +60,7 @@ export default function ProductCard({ product }: ProductCardProps) {
         <p className="text-xl font-bold text-primary">${product.price.toFixed(2)}</p>
         <div className="flex items-center gap-2">
             <Button asChild variant="outline" size="icon">
-                <Link href={`/documentation#product-${product.id}`} aria-label={t('product_card.view_documentation')}>
+                <Link href={`/${locale}/documentation#product-${product.id}`} aria-label={t('product_card.view_documentation')}>
                     <Info className="h-4 w-4" />
                 </Link>
             </Button>

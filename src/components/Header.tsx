@@ -1,7 +1,7 @@
 'use client';
 
 import Link from 'next/link';
-import { ShoppingCart, Languages } from 'lucide-react';
+import { ShoppingCart, Languages, FileText } from 'lucide-react';
 import { Button } from './ui/button';
 import { useCart } from '@/context/CartProvider';
 import CartSheet from './CartSheet';
@@ -51,16 +51,16 @@ export default function Header() {
     <>
       <header className="sticky top-0 z-50 w-full border-b border-border/40 bg-background/95 backdrop-blur supports-[backdrop-filter]:bg-background/60">
         <div className="container flex h-14 max-w-screen-2xl items-center">
-          <Link href="/shop" className="mr-6 flex items-center space-x-2">
+          <Link href={`/${currentLocale}/shop`} className="mr-6 flex items-center space-x-2">
             <Logo />
             <span className="font-bold sm:inline-block font-headline">
               Amplify Insights
             </span>
           </Link>
           <nav className="hidden md:flex items-center space-x-6 text-sm font-medium">
-            <Link href="/shop">{t('header.shop')}</Link>
-            <Link href="/terms">{t('header.terms')}</Link>
-            <Link href="/refund-policy">{t('header.refund_policy')}</Link>
+            <Link href={`/${currentLocale}/shop`}>{t('header.shop')}</Link>
+            <Link href={`/${currentLocale}/documentation`}>{t('header.documentation')}</Link>
+            <Link href={`/${currentLocale}/contact`}>{t('header.contact_us')}</Link>
           </nav>
           <div className="flex flex-1 items-center justify-end space-x-2">
             <DropdownMenu>

@@ -3,7 +3,9 @@ export default {
   header: {
       shop: 'Shop',
       terms: 'Terms',
-      refund_policy: 'Refund Policy'
+      refund_policy: 'Refund Policy',
+      documentation: 'Documentation',
+      contact_us: 'Contact'
   },
   footer: {
       tagline: 'AI-powered digital products to elevate your business.',
