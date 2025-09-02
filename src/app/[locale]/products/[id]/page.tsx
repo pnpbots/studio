@@ -1,3 +1,4 @@
+
 import Image from 'next/image';
 import { products } from '@/lib/products';
 import { notFound } from 'next/navigation';
@@ -8,6 +9,7 @@ import { Separator } from '@/components/ui/separator';
 import AddToCartButton from '@/components/AddToCartButton';
 import RecommendedProducts from '@/components/RecommendedProducts';
 import { getStaticParams } from '@/locales/server';
+import { setStaticParamsLocale } from 'next-international/server';
 
 export function generateStaticParams() {
   const locales = getStaticParams();
@@ -26,6 +28,8 @@ export function generateStaticParams() {
 }
 
 export default async function ProductDetailPage({ params }: { params: { id: string, locale: string } }) {
+  setStaticParamsLocale(params.locale);
+
   const product = products.find(p => p.id === params.id);
   const locale = params.locale;
 
