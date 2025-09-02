@@ -8,16 +8,16 @@ import { Separator } from '@/components/ui/separator';
 import AddToCartButton from '@/components/AddToCartButton';
 import RecommendedProducts from '@/components/RecommendedProducts';
 import { setStaticParamsLocale } from 'next-international/server';
-import { getI18n, getScopedI18n, getCurrentLocale } from '@/locales/server';
+import { getI18n, getScopedI18n, getCurrentLocale, getStaticParams } from '@/locales/server';
 
-export async function generateStaticParams() {
-  const locales = ['en', 'es'];
+export function generateStaticParams() {
+  const locales = getStaticParams();
   const productIds = products.map(product => product.id);
 
   const staticParams: { locale: string, id: string }[] = [];
-  locales.forEach(locale => {
+  locales.forEach(localeObj => {
     productIds.forEach(id => {
-      staticParams.push({ locale, id });
+      staticParams.push({ locale: localeObj.locale, id });
     });
   });
 
