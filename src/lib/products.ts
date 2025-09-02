@@ -19,7 +19,21 @@ export const products: Product[] = [
     notIncludes: [
         "WhatsApp API subscription fees",
         "Advanced custom conversational flows"
-    ]
+    ],
+    name_es: 'Chatbot con IA para WhatsApp / Sitio Web',
+    description_es: 'Pre-entrenado para responder FAQs, tomar pedidos y agendar citas.',
+    longDescription_es:
+      'Un Chatbot con IA listo para usar en tu WhatsApp o sitio web, pre-entrenado para manejar preguntas frecuentes, tomar pedidos de clientes y agendar citas. Esta herramienta te ayuda a automatizar las interacciones con los clientes y mejorar los tiempos de respuesta. Tiempo de entrega: 3–5 días.',
+    category_es: 'Herramientas de Automatización',
+    includes_es: [
+      'Configuración e integración completa',
+      'Branding personalizado para que coincida con tu negocio',
+      '1 mes de soporte',
+    ],
+    notIncludes_es: [
+      'Costos de suscripción de la API de WhatsApp',
+      'Flujos conversacionales personalizados avanzados',
+    ],
   },
   {
     id: '2',
@@ -39,7 +53,21 @@ export const products: Product[] = [
     notIncludes: [
         "Domain name and hosting costs",
         "E-commerce functionality"
-    ]
+    ],
+    name_es: 'Landing Page + Formulario de Captura de Leads',
+    description_es: 'Un sitio web de una página con información del negocio, formulario de contacto y Google Maps.',
+    longDescription_es:
+      'Obtén un sitio web profesional de una página para mostrar tu negocio. Incluye la información de tu empresa, un formulario de contacto para capturar leads y un mapa de Google integrado. Perfecto para establecer tu presencia en línea rápidamente. Tiempo de entrega: 5–7 días.',
+    category_es: 'Herramientas de Marketing',
+    includes_es: [
+      'Diseño optimizado para móviles',
+      'Asistencia en la configuración de dominio personalizado',
+      'Notificaciones por correo electrónico para nuevos leads',
+    ],
+    notIncludes_es: [
+      'Costos de nombre de dominio y hosting',
+      'Funcionalidad de comercio electrónico',
+    ],
   },
   {
     id: '3',
@@ -59,7 +87,21 @@ export const products: Product[] = [
     notIncludes: [
         "Social media account management",
         "Scheduling or posting services"
-    ]
+    ],
+    name_es: 'Kit de Contenido con IA para Redes Sociales',
+    description_es: '30 publicaciones de marca listas para usar con textos, hashtags e imágenes.',
+    longDescription_es:
+      'Impulsa tu presencia en redes sociales con un kit de 30 publicaciones listas para usar y con branding profesional. Cada publicación viene con textos atractivos, hashtags relevantes e imágenes de alta calidad, todo adaptado a tu negocio. Tiempo de entrega: 3–5 días.',
+    category_es: 'Herramientas de Marketing',
+    includes_es: [
+      '30 publicaciones listas para publicar en redes sociales',
+      'Plantillas editables de Canva para uso futuro',
+      'Un calendario de publicación de contenido',
+    ],
+    notIncludes_es: [
+      'Gestión de cuentas de redes sociales',
+      'Servicios de programación o publicación',
+    ],
   },
   {
     id: '4',
@@ -79,7 +121,21 @@ export const products: Product[] = [
     notIncludes: [
         "Cost of Mailchimp subscription or WhatsApp API fees",
         "Content creation for additional campaigns"
-    ]
+    ],
+    name_es: 'Campaña Automatizada de Email y WhatsApp',
+    description_es: 'Mensajes automáticos para promociones, cumpleaños y recordatorios.',
+    longDescription_es:
+      'Atrae a tus clientes con campañas automatizadas de email y WhatsApp. Configuraremos mensajes automáticos para promociones especiales, cumpleaños de clientes y recordatorios de citas para mantener a tu audiencia comprometida e informada. Tiempo de entrega: 5–7 días.',
+    category_es: 'Herramientas de Automatización',
+    includes_es: [
+      'Configuración en Mailchimp o API de WhatsApp Business',
+      '3 plantillas de campaña listas para usar (ej. bienvenida, promo, cumpleaños)',
+      'Segmentación de audiencia para mensajes dirigidos',
+    ],
+    notIncludes_es: [
+      'Costo de suscripción de Mailchimp o tarifas de API de WhatsApp',
+      'Creación de contenido para campañas adicionales',
+    ],
   },
     {
     id: '5',
@@ -99,7 +155,21 @@ export const products: Product[] = [
     notIncludes: [
         "Manual posting of responses",
         "Handling of customer disputes"
-    ]
+    ],
+    name_es: 'Gestor de Reseñas y Reputación con IA',
+    description_es: 'Monitorea y responde a reseñas en Google/Facebook.',
+    longDescription_es:
+      'Protege tu reputación en línea con nuestro gestor de reseñas impulsado por IA. El sistema monitorea activamente las reseñas en Google y Facebook y puede generar borradores de respuestas, ayudándote a mantenerte al tanto de los comentarios de los clientes sin esfuerzo. Tiempo de entrega: 2 días.',
+    category_es: 'Gestión de Reputación',
+    includes_es: [
+      'Configuración inicial y conexión a tus cuentas',
+      '1 mes de seguimiento automatizado de reseñas',
+      'Un informe de resumen semanal',
+    ],
+    notIncludes_es: [
+      'Publicación manual de respuestas',
+      'Manejo de disputas con clientes',
+    ],
   },
   {
     id: '6',
@@ -119,7 +189,21 @@ export const products: Product[] = [
     notIncludes: [
         "Product photography",
         "Manual data entry of all menu/catalog items"
-    ]
+    ],
+    name_es: 'Menú / Catálogo Digital con Código QR',
+    description_es: 'Un menú o catálogo de productos interactivo en línea en varios idiomas.',
+    longDescription_es:
+      'Moderniza tu negocio con un menú o catálogo de productos digital, accesible mediante un código QR. Cuenta con soporte para múltiples idiomas y actualizaciones fáciles. Proporcionamos hosting y pegatinas con el código QR para que comiences. Tiempo de entrega: 3 días.',
+    category_es: 'Herramientas de Negocio',
+    includes_es: [
+      '1 año de hosting gratuito',
+      'Pegatinas físicas con código QR para tu local',
+      'Optimización SEO básica para ayudar a los clientes a encontrarte',
+    ],
+    notIncludes_es: [
+      'Fotografía de productos',
+      'Entrada manual de todos los artículos del menú/catálogo',
+    ],
   },
   {
     id: '7',
@@ -139,7 +223,21 @@ export const products: Product[] = [
     notIncludes: [
         "Blog posting and formatting on your website",
         "Ongoing SEO performance tracking"
-    ]
+    ],
+    name_es: 'Redactor de Blogs y SEO con IA',
+    description_es: '4 artículos de blog optimizados para palabras clave de búsqueda local.',
+    longDescription_es:
+      'Mejora el ranking de tu sitio web en los motores de búsqueda con 4 artículos de blog escritos profesionalmente. Nuestro proceso asistido por IA identifica palabras clave locales relevantes y crea contenido optimizado de alta calidad para atraer a más clientes. Tiempo de entrega: 5 días.',
+    category_es: 'Herramientas de Marketing',
+    includes_es: [
+      'Investigación inicial de palabras clave para tu área de negocio',
+      '4 artículos de blog optimizados para SEO (500-800 palabras cada uno)',
+      'Títulos y metadescripciones amigables para SEO',
+    ],
+    notIncludes_es: [
+      'Publicación y formato del blog en tu sitio web',
+      'Seguimiento continuo del rendimiento SEO',
+    ],
   },
   {
     id: '8',
@@ -159,7 +257,21 @@ export const products: Product[] = [
     notIncludes: [
         "Integration with accounting software (e.g., QuickBooks)",
         "Payment processing gateway"
-    ]
+    ],
+    name_es: 'Generador de Cotizaciones y Facturas',
+    description_es: 'Cotizaciones y facturas automáticas en PDF enviadas por correo electrónico.',
+    longDescription_es:
+      'Agiliza tu proceso de facturación con un generador automatizado de cotizaciones y facturas. Crea y envía documentos PDF profesionales y con tu marca a tus clientes por correo electrónico, con todos tus datos almacenados de forma segura en la nube. Tiempo de entrega: 3 días.',
+    category_es: 'Herramientas de Negocio',
+    includes_es: [
+      'Branding personalizado con tu logo',
+      'Plantillas personalizables para cotizaciones y facturas',
+      'Almacenamiento en la nube para tus documentos',
+    ],
+    notIncludes_es: [
+      'Integración con software de contabilidad (ej. QuickBooks)',
+      'Pasarela de procesamiento de pagos',
+    ],
   },
   {
     id: '9',
@@ -171,7 +283,20 @@ export const products: Product[] = [
     category: 'Bundled Packages',
     reviews: [],
     includes: ['Landing Page + Lead Capture Form', 'Digital Menu / Catalog with QR Code', 'Google Maps professional setup'],
-    notIncludes: ['Domain and hosting costs', 'Social media setup']
+    notIncludes: ['Domain and hosting costs', 'Social media setup'],
+    name_es: 'Paquete de Visibilidad Inicial',
+    description_es: 'Para cafeterías, tiendas locales y barberías. Incluye Landing page, menú/catálogo QR y configuración de Google Maps.',
+    longDescription_es: 'El paquete perfecto para nuevos negocios o aquellos que necesitan presencia en línea. Incluye una landing page, un menú o catálogo digital accesible por QR y una configuración profesional de Google Maps para que te noten. Ideal para cafeterías, tiendas locales y barberías.',
+    category_es: 'Paquetes Combinados',
+    includes_es: [
+      'Landing Page + Formulario de Captura de Leads',
+      'Menú / Catálogo Digital con Código QR',
+      'Configuración profesional de Google Maps',
+    ],
+    notIncludes_es: [
+      'Costos de dominio y hosting',
+      'Configuración de redes sociales',
+    ],
   },
   {
     id: '10',
@@ -183,7 +308,20 @@ export const products: Product[] = [
     category: 'Bundled Packages',
     reviews: [],
     includes: ['AI Chatbot for WhatsApp / Website', 'Automated Email & WhatsApp Campaign', 'AI Social Media Content Kit'],
-    notIncludes: ['Ad spend for campaigns', 'Platform subscription fees (e.g. Mailchimp)']
+    notIncludes: ['Ad spend for campaigns', 'Platform subscription fees (e.g. Mailchimp)'],
+    name_es: 'Paquete Imán de Clientes',
+    description_es: 'Para clínicas, salones e inmobiliarias. Incluye Chatbot, automatización de Email/WhatsApp y 30 publicaciones sociales.',
+    longDescription_es: 'Atrae y retén más clientes con este potente paquete de automatización y contenido. Incluye un chatbot con IA, campañas de marketing automatizadas por Email/WhatsApp y un mes completo de contenido para redes sociales. Ideal para negocios basados en servicios como clínicas, salones e inmobiliarias.',
+    category_es: 'Paquetes Combinados',
+    includes_es: [
+      'Chatbot con IA para WhatsApp / Sitio Web',
+      'Campaña Automatizada de Email y WhatsApp',
+      'Kit de Contenido con IA para Redes Sociales',
+    ],
+    notIncludes_es: [
+      'Gasto publicitario para campañas',
+      'Tarifas de suscripción a plataformas (ej. Mailchimp)',
+    ],
   },
   {
     id: '11',
@@ -195,7 +333,17 @@ export const products: Product[] = [
     category: 'Bundled Packages',
     reviews: [],
     includes: ['AI Blog & SEO Writer', 'AI Review & Reputation Manager', 'AI Social Media Content Kit'],
-    notIncludes: ['Website hosting', 'Ongoing SEO monitoring']
+    notIncludes: ['Website hosting', 'Ongoing SEO monitoring'],
+    name_es: 'Paquete de Autoridad Local',
+    description_es: 'Para hoteles, abogados y gimnasios. Incluye artículos de blog SEO, gestor de reseñas y un kit de redes sociales.',
+    longDescription_es: 'Establece tu negocio como un líder en tu área local. Este paquete combina marketing de contenidos, gestión de reputación y presencia en redes sociales para construir confianza y autoridad. Perfecto для hoteles, abogados, gimnasios y otros servicios profesionales.',
+    category_es: 'Paquetes Combinados',
+    includes_es: [
+      'Redactor de Blogs y SEO con IA',
+      'Gestor de Reseñas y Reputación con IA',
+      'Kit de Contenido con IA para Redes Sociales',
+    ],
+    notIncludes_es: ['Hosting del sitio web', 'Monitoreo SEO continuo'],
   },
   {
     id: '12',
@@ -207,6 +355,19 @@ export const products: Product[] = [
     category: 'Bundled Packages',
     reviews: [],
     includes: ['All 8 individual AI tools', '2 months of premium automation support', 'Priority service queue'],
-    notIncludes: ['Third-party software subscription costs', 'Custom development work']
+    notIncludes: ['Third-party software subscription costs', 'Custom development work'],
+    name_es: 'Transformación Digital Completa',
+    description_es: 'Para restaurantes, e-commerce y agencias. Incluye las 8 herramientas y 2 meses de soporte de automatización.',
+    longDescription_es: 'La solución definitiva todo en uno para una transformación digital completa. Este paquete incluye nuestras 8 potentes herramientas de IA, más dos meses de soporte dedicado para nuestros servicios de automatización para garantizar una implementación fluida y exitosa. Ideal para negocios establecidos como restaurantes, tiendas de e-commerce y agencias.',
+    category_es: 'Paquetes Combinados',
+    includes_es: [
+      'Las 8 herramientas de IA individuales',
+      '2 meses de soporte de automatización premium',
+      'Cola de servicio prioritario',
+    ],
+    notIncludes_es: [
+      'Costos de suscripción a software de terceros',
+      'Trabajo de desarrollo personalizado',
+    ],
   }
 ];

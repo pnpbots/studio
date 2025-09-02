@@ -13,6 +13,12 @@ export interface Product {
   }[];
   includes: string[];
   notIncludes: string[];
+  name_es: string;
+  description_es: string;
+  longDescription_es: string;
+  category_es: string;
+  includes_es: string[];
+  notIncludes_es: string[];
 }
 
 export interface CartItem {

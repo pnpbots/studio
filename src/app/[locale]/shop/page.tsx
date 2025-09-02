@@ -10,11 +10,12 @@ import {
   SelectValue,
 } from '@/components/ui/select';
 import { Input } from '@/components/ui/input';
-import { useI18n } from '@/locales/client';
+import { useI18n, useCurrentLocale } from '@/locales/client';
 import { useRouter, useSearchParams } from 'next/navigation';
 
 export default function ShopPage() {
   const t = useI18n();
+  const locale = useCurrentLocale();
   const router = useRouter();
   const searchParams = useSearchParams();
 
@@ -26,8 +27,8 @@ export default function ShopPage() {
 
   // Category filtering
   if (category && category !== 'all') {
-    filteredProducts = filteredProducts.filter(
-      p => p.category === category
+    filteredProducts = filteredProducts.filter(p => 
+      (locale === 'es' ? p.category_es : p.category) === category
     );
   }
 
@@ -37,7 +38,9 @@ export default function ShopPage() {
     filteredProducts = filteredProducts.filter(
       p =>
         p.name.toLowerCase().includes(searchTerm) ||
-        p.description.toLowerCase().includes(searchTerm)
+        p.description.toLowerCase().includes(searchTerm) ||
+        p.name_es.toLowerCase().includes(searchTerm) ||
+        p.description_es.toLowerCase().includes(searchTerm)
     );
   }
 
@@ -51,7 +54,11 @@ export default function ShopPage() {
         filteredProducts.sort((a, b) => b.price - a.price);
         break;
       case 'name-asc':
-        filteredProducts.sort((a, b) => a.name.localeCompare(b.name));
+        filteredProducts.sort((a, b) => {
+            const nameA = locale === 'es' ? a.name_es : a.name;
+            const nameB = locale === 'es' ? b.name_es : b.name;
+            return nameA.localeCompare(nameB)
+        });
         break;
     }
   }
@@ -75,7 +82,7 @@ export default function ShopPage() {
     router.push(`?${newParams.toString()}`);
   }
 
-  const categories = [...new Set(products.map(p => p.category))];
+  const categories = [...new Set(products.map(p => locale === 'es' ? p.category_es : p.category))];
 
   return (
     <div className="container mx-auto px-4 py-8">

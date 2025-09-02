@@ -7,6 +7,7 @@ import { Button } from './ui/button';
 import { Input } from './ui/input';
 import { X } from 'lucide-react';
 import Link from 'next/link';
+import { useCurrentLocale } from '@/locales/client';
 
 interface CartItemProps {
   item: CartItemType;
@@ -14,13 +15,16 @@ interface CartItemProps {
 
 export default function CartItem({ item }: CartItemProps) {
   const { updateQuantity, removeFromCart } = useCart();
+  const locale = useCurrentLocale();
+  const name = locale === 'es' ? item.product.name_es : item.product.name;
+
 
   return (
     <div className="flex items-start space-x-4">
       <div className="relative h-20 w-20 flex-shrink-0 overflow-hidden rounded-md">
         <Image
           src={item.product.image}
-          alt={item.product.name}
+          alt={name}
           fill
           className="object-cover"
           data-ai-hint={`${item.product.category.toLowerCase()} ${item.product.name.toLowerCase().split(' ')[0]}`}
@@ -28,7 +32,7 @@ export default function CartItem({ item }: CartItemProps) {
       </div>
       <div className="flex-1">
         <Link href={`/products/${item.product.id}`} className="font-medium hover:underline">
-          {item.product.name}
+          {name}
         </Link>
         <p className="text-sm text-muted-foreground">
           ${item.product.price.toFixed(2)}

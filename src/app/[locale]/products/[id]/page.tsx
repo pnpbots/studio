@@ -8,6 +8,7 @@ import { Separator } from '@/components/ui/separator';
 import AddToCartButton from '@/components/AddToCartButton';
 import RecommendedProducts from '@/components/RecommendedProducts';
 import { setStaticParamsLocale } from 'next-international/server';
+import { getI18n, getScopedI18n, getCurrentLocale } from '@/locales/server';
 
 export async function generateStaticParams({ params }: { params: { locale: string }}) {
   setStaticParamsLocale(params.locale);
@@ -24,8 +25,9 @@ export async function generateStaticParams({ params }: { params: { locale: strin
   return staticParams;
 }
 
-export default function ProductDetailPage({ params }: { params: { id: string } }) {
+export default async function ProductDetailPage({ params }: { params: { id: string, locale: string } }) {
   const product = products.find(p => p.id === params.id);
+  const locale = getCurrentLocale();
 
   if (!product) {
     notFound();
@@ -35,6 +37,11 @@ export default function ProductDetailPage({ params }: { params: { id: string } }
     ? product.reviews.reduce((acc, review) => acc + review.rating, 0) / product.reviews.length
     : 0;
 
+  const name = locale === 'es' ? product.name_es : product.name;
+  const description = locale === 'es' ? product.description_es : product.description;
+  const longDescription = locale === 'es' ? product.longDescription_es : product.longDescription;
+  const category = locale === 'es' ? product.category_es : product.category;
+
   return (
     <div className="container mx-auto px-4 py-12">
       <div className="grid md:grid-cols-2 gap-12 items-start">
@@ -42,7 +49,7 @@ export default function ProductDetailPage({ params }: { params: { id: string } }
           <div className="aspect-video relative bg-muted rounded-lg overflow-hidden">
             <Image
               src={product.image}
-              alt={product.name}
+              alt={name}
               fill
               className="object-cover"
               data-ai-hint={`${product.category.toLowerCase()} ${product.name.toLowerCase().split(' ')[0]}`}
@@ -52,15 +59,15 @@ export default function ProductDetailPage({ params }: { params: { id: string } }
 
         <div className="space-y-6">
           <div>
-            <p className="text-sm text-primary font-medium">{product.category}</p>
-            <h1 className="text-3xl lg:text-4xl font-bold font-headline mt-1">{product.name}</h1>
+            <p className="text-sm text-primary font-medium">{category}</p>
+            <h1 className="text-3xl lg:text-4xl font-bold font-headline mt-1">{name}</h1>
             <div className="flex items-center gap-2 mt-2">
               <StarRating rating={averageRating} />
               <span className="text-sm text-muted-foreground">({product.reviews.length} reviews)</span>
             </div>
           </div>
 
-          <p className="text-lg text-muted-foreground">{product.description}</p>
+          <p className="text-lg text-muted-foreground">{description}</p>
           
           <div className="flex items-baseline gap-4">
               <span className="text-4xl font-bold text-primary">${product.price.toFixed(2)}</span>
@@ -82,7 +89,7 @@ export default function ProductDetailPage({ params }: { params: { id: string } }
         <div className="md:col-span-2 space-y-8">
             <h2 className="text-2xl font-bold font-headline">About this Product</h2>
             <div className="prose prose-blue max-w-none text-foreground/90">
-                <p>{product.longDescription}</p>
+                <p>{longDescription}</p>
             </div>
             
             <Separator />
