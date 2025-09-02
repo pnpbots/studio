@@ -10,8 +10,7 @@ import RecommendedProducts from '@/components/RecommendedProducts';
 import { setStaticParamsLocale } from 'next-international/server';
 import { getI18n, getScopedI18n, getCurrentLocale } from '@/locales/server';
 
-export async function generateStaticParams({ params }: { params: { locale: string }}) {
-  setStaticParamsLocale(params.locale);
+export async function generateStaticParams() {
   const locales = ['en', 'es'];
   const productIds = products.map(product => product.id);
 
@@ -26,6 +25,7 @@ export async function generateStaticParams({ params }: { params: { locale: strin
 }
 
 export default async function ProductDetailPage({ params }: { params: { id: string, locale: string } }) {
+  setStaticParamsLocale(params.locale);
   const product = products.find(p => p.id === params.id);
   const locale = getCurrentLocale();
 
