@@ -7,27 +7,27 @@ import StarRating from '@/components/StarRating';
 import { Separator } from '@/components/ui/separator';
 import AddToCartButton from '@/components/AddToCartButton';
 import RecommendedProducts from '@/components/RecommendedProducts';
-import { setStaticParamsLocale } from 'next-international/server';
-import { getI18n, getScopedI18n, getCurrentLocale, getStaticParams } from '@/locales/server';
+import { getStaticParams } from '@/locales/server';
 
 export function generateStaticParams() {
   const locales = getStaticParams();
-  const productIds = products.map(product => product.id);
+  const params: { locale: string; id: string }[] = [];
 
-  const staticParams: { locale: string, id: string }[] = [];
   locales.forEach(localeObj => {
-    productIds.forEach(id => {
-      staticParams.push({ locale: localeObj.locale, id });
+    products.forEach(product => {
+      params.push({
+        locale: localeObj.locale,
+        id: product.id,
+      });
     });
   });
 
-  return staticParams;
+  return params;
 }
 
 export default async function ProductDetailPage({ params }: { params: { id: string, locale: string } }) {
-  setStaticParamsLocale(params.locale);
   const product = products.find(p => p.id === params.id);
-  const locale = getCurrentLocale();
+  const locale = params.locale;
 
   if (!product) {
     notFound();

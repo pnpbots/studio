@@ -39,8 +39,8 @@ export default function ShopPage() {
       p =>
         p.name.toLowerCase().includes(searchTerm) ||
         p.description.toLowerCase().includes(searchTerm) ||
-        p.name_es.toLowerCase().includes(searchTerm) ||
-        p.description_es.toLowerCase().includes(searchTerm)
+        p.name_es?.toLowerCase().includes(searchTerm) ||
+        p.description_es?.toLowerCase().includes(searchTerm)
     );
   }
 

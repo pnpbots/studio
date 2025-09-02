@@ -1,5 +1,6 @@
 {
   "firebase_hosting": {
     "deploymentHostingUrl": "https://amplify-storefront.web.app"
-  }
+  },
+  "cloud_run_deploy": {}
 }
