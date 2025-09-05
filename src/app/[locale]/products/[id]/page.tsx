@@ -31,7 +31,6 @@ export default async function ProductDetailPage({ params }: { params: { id: stri
   setStaticParamsLocale(params.locale);
 
   const product = products.find(p => p.id === params.id);
-  const locale = params.locale;
 
   if (!product) {
     notFound();
@@ -41,10 +40,10 @@ export default async function ProductDetailPage({ params }: { params: { id: stri
     ? product.reviews.reduce((acc, review) => acc + review.rating, 0) / product.reviews.length
     : 0;
 
-  const name = locale === 'es' ? product.name_es : product.name;
-  const description = locale === 'es' ? product.description_es : product.description;
-  const longDescription = locale === 'es' ? product.longDescription_es : product.longDescription;
-  const category = locale === 'es' ? product.category_es : product.category;
+  const name = params.locale === 'es' ? product.name_es : product.name;
+  const description = params.locale === 'es' ? product.description_es : product.description;
+  const longDescription = params.locale === 'es' ? product.longDescription_es : product.longDescription;
+  const category = params.locale === 'es' ? product.category_es : product.category;
 
   return (
     <div className="container mx-auto px-4 py-12">
