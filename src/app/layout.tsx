@@ -4,7 +4,7 @@ import './globals.css';
 export const metadata: Metadata = {
   title: 'Amplify Insights',
   description: 'AI-powered digital products store',
-  icons: null,
+  icons: [],
 };
 
 export default function RootLayout({
