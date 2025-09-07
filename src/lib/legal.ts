@@ -17,3 +17,35 @@ Last Updated Date: [Current Date]
 3. Eligible Refund Cases (Special Consideration): Refunds may be considered exceptionally for non-delivery of the product or major verifiable defects that prevent its use. Contact support within 7 days.
 4. Consulting Packages: For pre-paid consulting packages, refunds for unused hours may be considered on a case-by-case basis, subject to an administrative fee. Hours already used are non-refundable.
 `;
+
+export const privacyPolicy = `
+Amplify Insights LLC Privacy Policy.
+Last Updated Date: [Current Date]
+
+This Privacy Policy describes how Amplify Insights LLC ("we", "us", or "our") collects, uses, and discloses your personal information when you visit our website, purchase our products, or use our services.
+
+1. Information We Collect
+We collect information you provide directly to us, such as when you create an account, make a purchase, or contact customer support. This information may include:
+- Name and contact information (email address, phone number).
+- Payment information (processed by a third-party payment gateway; we do not store full credit card details).
+- Information about your purchase history and product interests.
+
+2. How We Use Your Information
+We use the information we collect to:
+- Process your transactions and fulfill your orders.
+- Communicate with you, including sending confirmations and responding to inquiries.
+- Improve and personalize our website and product offerings.
+- Send you marketing communications, if you opt-in.
+
+3. Information Sharing
+We do not sell or rent your personal information to third parties. We may share your information with third-party service providers who perform services on our behalf, such as payment processing and email delivery. These providers are obligated to protect your information and use it only for the purposes for which it was disclosed.
+
+4. Data Security
+We implement reasonable security measures to protect your personal information from unauthorized access, use, or disclosure. However, no internet-based site can be 100% secure, and we cannot guarantee absolute security.
+
+5. Your Rights
+You may have certain rights regarding your personal information, subject to local data protection laws. These may include the right to access, correct, or delete your personal information. To exercise these rights, please contact us.
+
+6. Contact Us
+If you have any questions about this Privacy Policy, please contact us at support@amplifyinsights.store.
+`;

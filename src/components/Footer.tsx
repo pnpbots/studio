@@ -61,7 +61,7 @@ export default async function Footer() {
             <ul className="mt-4 space-y-2">
               <li><Link href="/terms" className="text-sm hover:text-primary transition-colors">{t('footer.terms_of_service')}</Link></li>
               <li><Link href="/refund-policy" className="text-sm hover:text-primary transition-colors">{t('footer.refund_policy')}</Link></li>
-              <li><Link href="#" className="text-sm hover:text-primary transition-colors">{t('footer.privacy_policy')}</Link></li>
+              <li><Link href="/privacy-policy" className="text-sm hover:text-primary transition-colors">{t('footer.privacy_policy')}</Link></li>
             </ul>
           </div>
         </div>
