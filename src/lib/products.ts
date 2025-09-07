@@ -1,3 +1,4 @@
+
 import type { Product } from './types';
 
 export const products: Product[] = [
@@ -369,5 +370,25 @@ export const products: Product[] = [
       'Costos de suscripción a software de terceros',
       'Trabajo de desarrollo personalizado',
     ],
+  },
+  {
+    id: '13',
+    name: 'Social Media Engagement Kit',
+    description: 'Boost your social media with this self-serve content delivery kit.',
+    longDescription: 'A complete kit to enhance your social media presence. Includes templates, content ideas, and a scheduler to keep your audience engaged. This is a self-serve tool that gives you everything you need to manage your social channels effectively.',
+    price: 24.99,
+    image: 'https://picsum.photos/600/400',
+    category: 'Social Media',
+    reviews: [],
+    includes: ['Content templates', 'Engagement strategy guide', 'Post scheduler'],
+    notIncludes: ['Dedicated support', 'Content creation services'],
+    name_es: 'Kit de Interacción para Redes Sociales',
+    description_es: 'Impulsa tus redes sociales con este kit de entrega de contenido autoservicio.',
+    longDescription_es: 'Un kit completo para mejorar tu presencia en redes sociales. Incluye plantillas, ideas de contenido y un programador para mantener a tu audiencia interesada. Esta es una herramienta de autoservicio que te da todo lo que necesitas para gestionar tus canales sociales de manera efectiva.',
+    category_es: 'Redes Sociales',
+    includes_es: ['Plantillas de contenido', 'Guía de estrategia de interacción', 'Programador de publicaciones'],
+    notIncludes_es: ['Soporte dedicado', 'Servicios de creación de contenido'],
   }
 ];
+
+    
