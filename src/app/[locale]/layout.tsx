@@ -22,12 +22,14 @@ export default function LocaleLayout({
   return (
     <I18nProviderClient locale={locale}>
       <CartProvider>
-        <div className="flex flex-col min-h-screen" suppressHydrationWarning>
-          <Header />
-          <main className="flex-grow">{children}</main>
-          <Footer />
-        </div>
-        <Toaster />
+        <body suppressHydrationWarning>
+          <div className="flex flex-col min-h-screen">
+            <Header />
+            <main className="flex-grow">{children}</main>
+            <Footer />
+          </div>
+          <Toaster />
+        </body>
       </CartProvider>
     </I18nProviderClient>
   );
