@@ -16,7 +16,7 @@ export default function RootLayout({
   // but doesn't have locale information. We will use the [locale] layout instead.
   // This simplified RootLayout will render the children which will be the localized routes.
   return (
-    <html lang="en">
+    <html lang="en" suppressHydrationWarning>
       <head>
         <link rel="preconnect" href="https://fonts.googleapis.com" />
         <link
